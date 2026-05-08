@@ -1,1 +1,23 @@
+# Environments
 venv/
+env/
+.env
+
+# Python junk
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Data & Models (Large files shouldn't be on Git)
+*.csv
+*.pkl
+*.h5
+*.model
+
+# macOS system files
+.DS_Store
