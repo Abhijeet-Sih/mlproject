@@ -1,5 +1,6 @@
 import sys
 from dataclasses import dataclass
+import os
 
 import numpy as np 
 import pandas as pd
@@ -16,7 +17,7 @@ from src.utils import save_object
 
 @dataclass
 class DataTransformationConfig:
-    preprocessor_obj_file_path=os.path.join('artifacts',"proprocessor.pkl")
+    preprocessor_obj_file_path=os.path.join('artifacts',"preprocessor.pkl")
 
 class DataTransformation:
     def __init__(self):
